@@ -26,3 +26,10 @@ This repository contains an ESP32-based Pokémon GO Plus protocol emulator and f
 - Separate BLE/protocol emulation from device-specific credentials and patching. Never commit device keys, MAC addresses, blobs, or other secrets; keep test credentials synthetic.
 - Add host tests for packet/state-machine behavior and validate firmware builds for the exact ESP32 target.
 - For supported ESP32-S3 or ESP32-C5 firmware paths, use `qemu_esp32` for repeatable boot/peripheral tests; first confirm the model covers the peripherals actually used. Use physical hardware for radio and timing claims that the emulator cannot establish.
+
+## Regular upstream review
+
+- This repository contains forked or adapted upstream code. At the start of work that touches inherited code, check the parent project's current development branch, recent commits, tags/releases, changelog, and contribution guidance.
+- Review upstream currency at least monthly while the fork is active, and again before releases or major integrations. Record the date and exact upstream ref reviewed, relevant changes, and whether each was adopted, deferred, or rejected with a reason.
+- Compare before syncing. Prefer focused backports or cherry-picks; do not blindly merge upstream or discard local adaptations. Verify API/build compatibility and run the affected tests after each adopted change.
+- Send generally useful fixes to the owning upstream project when appropriate, preserving licensing and attribution. Link relevant upstream issues, pull requests, and source commits in the handoff.
