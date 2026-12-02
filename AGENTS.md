@@ -72,5 +72,6 @@ This repository contains an ESP32-based Pokémon GO Plus protocol emulator and f
 - For supported ESP32-S3 or ESP32-C5 firmware paths, use `qemu_esp32` for repeatable boot/peripheral tests; first confirm the model covers the peripherals actually used. Use physical hardware for radio and timing claims that the emulator cannot establish.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `yohanes/pgpemu`.
 
 Review ESP-IDF, NimBLE/BLE APIs, and original protocol/device sources. Use qemu_esp32 for modeled ESP32-S3/C5 firmware paths; hardware is still required for RF claims.
